@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "headpixelate",
+  "version": "${version}",
+  "name": "[CENSOR]",
+  "description": "Замазывает лица мозаикой, цветом или картинкой, как в Bodycam. Настройки: Mod Menu, F6, либо кнопка настройки. / Censors faces with a mosaic, solid color, or custom image, Bodycam-style. Settings: Mod Menu, F6, or the config button.",
+  "authors": ["Evrey"],
+  "license": "MIT",
+  "icon": "assets/headpixelate/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.headpixelate.HeadPixelateClient"],
+    "modmenu": ["com.headpixelate.ModMenuIntegration"]
+  },
+  "mixins": ["headpixelate.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
