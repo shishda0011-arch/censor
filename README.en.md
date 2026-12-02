@@ -43,6 +43,8 @@ Config: `config/headpixelate.json`. Images: `config/censor-mod/images`.
 The settings offer two ways to project it: **EXACT** (default, more accurate) and **APPROX** (rougher, but independent of what happens inside the world renderer). With some shader packs APPROX can help.
 
 ## Supported versions
+- [GitHub Releases](https://github.com/shishda0011-arch/censor/releases) — a jar for every version.
+
 
 Built for: 1.20.1, 1.21.1, 1.21.10, 1.21.11, 26.1, 26.2, 26.3.
 
